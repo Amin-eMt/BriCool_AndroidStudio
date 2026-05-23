@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "833666164622",
+    "project_id": "moutia-pres",
+    "storage_bucket": "moutia-pres.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:833666164622:android:de6936685b309ee99d26df",
+        "android_client_info": {
+          "package_name": "com.example.moutia_presapp"
+        }
+      },
+
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDH0BYGkMwSHmrNGoQbnNEziPyMRPa9We4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
